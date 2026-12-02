@@ -1,6 +1,6 @@
 # Write your SQL code for the database creation here. Good luck! 
 USE ShopDB; 
-CREATE UNIQUE INDEX idx_email
+CREATE UNIQUE INDEX Email
 ON Customers (Email);
-CREATE INDEX idx_product_name
+CREATE INDEX Name
 ON Products (Name);
